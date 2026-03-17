@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android"
+    android:interpolator="@android:anim/accelerate_decelerate_interpolator"
+    android:shareInterpolator="false">
+
+    <!-- Основное движение с эффектом ускорения и замедления -->
+    <translate
+        android:fromXDelta="0%"
+        android:toXDelta="75%"
+        android:fromYDelta="0%"
+        android:toYDelta="-15%"
+        android:duration="5000"
+        android:fillAfter="true"
+        android:interpolator="@android:anim/accelerate_decelerate_interpolator" />
+
+    <!-- Вращение с изменением скорости (как будто катится по неровной поверхности) -->
+    <rotate
+        android:fromDegrees="0"
+        android:toDegrees="720"
+        android:duration="5000"
+        android:repeatMode="restart"
+        android:repeatCount="0"
+        android:interpolator="@android:anim/accelerate_decelerate_interpolator" />
+
+    <!-- Прыжки с изменением амплитуды -->
+    <set android:interpolator="@android:anim/bounce_interpolator">
+        <!-- Вертикальное движение (прыжки) -->
+        <translate
+            android:fromYDelta="0%"
+            android:toYDelta="-30%"
+            android:duration="1000"
+            android:repeatMode="reverse"
+            android:repeatCount="4"
+            android:fillAfter="true"
+            android:interpolator="@android:anim/bounce_interpolator" />
+    </set>
+
+    <!-- Изменение размера с эффектом сжатия при приземлении -->
+    <scale
+        android:fromXScale="1.0"
+        android:toXScale="1.3"
+        android:fromYScale="1.0"
+        android:toYScale="0.8"
+        android:pivotX="50%"
+        android:pivotY="100%"
+        android:duration="300"
+        android:repeatMode="reverse"
+        android:repeatCount="4"
+        android:interpolator="@android:anim/overshoot_interpolator" />
+
+    <!-- Эффект радости (легкое покачивание) в конце пути -->
+    <set
+        android:startOffset="4500"
+        android:duration="1000">
+
+        <rotate
+            android:fromDegrees="-5"
+            android:toDegrees="5"
+            android:pivotX="50%"
+            android:pivotY="50%"
+            android:repeatMode="reverse"
+            android:repeatCount="2"
+            android:interpolator="@android:anim/cycle_interpolator" />
+
+        <scale
+            android:fromXScale="1.0"
+            android:toXScale="1.1"
+            android:fromYScale="1.0"
+            android:toYScale="1.1"
+            android:pivotX="50%"
+            android:pivotY="50%"
+            android:repeatMode="reverse"
+            android:repeatCount="2"
+            android:interpolator="@android:anim/cycle_interpolator" />
+    </set>
+
+</set>
