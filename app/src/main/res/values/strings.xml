@@ -1,3 +1,10 @@
 <resources>
     <string name="app_name">Kolobok</string>
+    <string name="kolobok_started">Колобок покатился к домику!</string>
+    <string name="kolobok_arrived">Колобок добрался до домика! 🎉</string>
+    <string name="kolobok_started_again">Колобок снова в пути!</string>
+    <string name="grass">трава</string>
+    <string name="house">домик</string>
+    <string name="kolobok">колобок</string>
+    <string name="flower">цветок</string>
 </resources>

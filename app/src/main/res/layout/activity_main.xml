@@ -1,73 +1,76 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout
-    xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
-    android:id="@+id/main"
+    android:id="@+id/root"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="#4CAF50"
     tools:context=".MainActivity">
 
-    <RelativeLayout
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:background="#4CAF50"> <!-- Зеленый фон поляны -->
+    <!-- Фон травы -->
+    <ImageView
+        android:id="@+id/grass"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:alpha="0.7"
+        android:contentDescription="@string/grass"
+        android:scaleType="centerCrop"
+        android:src="@drawable/grass"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
 
-        <!-- Трава с текстурой (можно заменить на свою картинку) -->
-        <ImageView
-            android:id="@+id/grass"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:contentDescription="grass"
-            android:src="@drawable/grass"
-            android:scaleType="centerCrop"
-            android:alpha="0.7" />
+    <!-- Домик -->
+    <ImageView
+        android:id="@+id/house"
+        android:layout_width="180dp"
+        android:layout_height="150dp"
+        android:contentDescription="@string/house"
+        android:scaleType="fitCenter"
+        android:src="@drawable/house"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_marginTop="50dp"
+        android:layout_marginEnd="30dp" />
 
-        <!-- Домик -->
-        <ImageView
-            android:id="@+id/house"
-            android:layout_width="180dp"
-            android:layout_height="150dp"
-            android:layout_alignParentRight="true"
-            android:layout_marginTop="50dp"
-            android:layout_marginRight="30dp"
-            android:src="@drawable/house"
-            android:contentDescription="house"
-            android:scaleType="fitCenter" />
+    <!-- Колобок -->
+    <ImageView
+        android:id="@+id/kolobok"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:contentDescription="@string/kolobok"
+        android:scaleType="fitCenter"
+        android:src="@drawable/kolobok"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:layout_marginStart="20dp" />
 
-        <!-- Колобок -->
-        <ImageView
-            android:id="@+id/kolobok"
-            android:layout_width="80dp"
-            android:layout_height="80dp"
-            android:layout_alignParentLeft="true"
-            android:layout_centerVertical="true"
-            android:layout_marginLeft="20dp"
-            android:src="@drawable/kolobok"
-            android:contentDescription="kolobok"
-            android:scaleType="fitCenter" />
+    <!-- Цветочки (опционально) -->
+    <ImageView
+        android:id="@+id/flower1"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:alpha="0.8"
+        android:contentDescription="@string/flower"
+        android:src="@drawable/flower"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_marginStart="100dp"
+        android:layout_marginTop="200dp" />
 
-        <!-- Цветы для украшения (опционально) -->
-        <ImageView
-            android:id="@+id/flower1"
-            android:layout_width="40dp"
-            android:layout_height="40dp"
-            android:layout_marginLeft="100dp"
-            android:layout_marginTop="200dp"
-            android:src="@drawable/flower"
-            android:contentDescription="flower"
-            android:alpha="0.8" />
+    <ImageView
+        android:id="@+id/flower2"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:alpha="0.8"
+        android:contentDescription="@string/flower"
+        android:src="@drawable/flower"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:layout_marginStart="250dp"
+        android:layout_marginBottom="150dp" />
 
-        <ImageView
-            android:id="@+id/flower2"
-            android:layout_width="40dp"
-            android:layout_height="40dp"
-            android:layout_marginLeft="250dp"
-            android:layout_marginBottom="150dp"
-            android:layout_alignParentBottom="true"
-            android:src="@drawable/flower"
-            android:contentDescription="flower"
-            android:alpha="0.8" />
-
-    </RelativeLayout>
 </androidx.constraintlayout.widget.ConstraintLayout>
